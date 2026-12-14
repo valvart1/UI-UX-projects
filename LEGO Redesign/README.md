@@ -1,0 +1,1 @@
+A School project where our goal was to redesign the LEGO adults section to have a more adult like and minimalistic feel, we also designed a new "Your Shelf" feature to help collectors to keep up more easily on what sets they have bought/built
