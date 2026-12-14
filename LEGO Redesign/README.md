@@ -1,1 +1,2 @@
 A School project where our goal was to redesign the LEGO adults section to have a more adult like and minimalistic feel, we also designed a new "Your Shelf" feature to help collectors to keep up more easily on what sets they have bought/built
+Link to the Figma prototype: https://www.figma.com/proto/9yeneVcK6IoYmNH9QeyL0Q/LEGO-redesign-Desktop?node-id=361-374&p=f&viewport=45%2C165%2C0.09&t=EllP9M9Vwfbp4Rla-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=361%3A374&page-id=361%3A263
